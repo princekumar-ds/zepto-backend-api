@@ -1,0 +1,11 @@
+﻿cust_id,customer_name,phone,email,city,dob,gender,pincode
+1,Akash Sharma,9876543210,akash@example.com,Delhi,1995-04-12,Male,110046
+2,John Mathew,9876543211,john@example.com,Delhi,1992-09-23,Male,110033
+3,Priya Singh,9876543212,priya@example.com,Noida,1998-01-17,Female,201301
+4,Neha Verma,9876543213,neha@example.com,Ghaziabad,1996-07-05,Female,201001
+5,Rohit Kumar,9876543214,rohit@example.com,Gurugram,1993-11-29,Male,122001
+6,Simran Kaur,9876543215,simran@example.com,Noida,2000-02-08,Female,201303
+7,Vikram Yadav,9876543216,vikram@example.com,Delhi,1991-06-14,Male,110092
+8,Ananya Gupta,9876543217,ananya@example.com,Faridabad,1999-12-02,Female,121001
+9,Karan Mehta,9876543218,karan@example.com,Noida,1994-03-21,Male,201305
+10,Meera Joshi,9876543219,meera@example.com,Ghaziabad,1997-08-16,Female,201002
