@@ -1,4 +1,4 @@
-Unzip these CSV files into the SAME folder as the session notebook, then run the notebook top to bottom.
+
 # Zepto Backend API - Quick Commerce REST Service
 
 A modular, secure, and production-ready RESTful backend API for a Zepto quick-commerce system built with **Flask + SQLAlchemy + MySQL** and **JWT Role-Based Access Control (RBAC)**.
